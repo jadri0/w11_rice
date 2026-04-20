@@ -1,0 +1,65 @@
+{
+  "LastIndexTime": "2026-04-16T01:04:48.0540526+02:00",
+  "ProgramSources": [
+    {
+      "Location": "C:\\Program Files\\Google\\Chrome",
+      "Name": "Chrome",
+      "Enabled": true,
+      "UniqueIdentifier": "c:\\program files\\google\\chrome"
+    }
+  ],
+  "DisabledProgramSources": [
+    {
+      "Location": "C:\\Program Files\\Google\\Chrome\\Application",
+      "Name": "chrome_proxy",
+      "Enabled": false,
+      "UniqueIdentifier": "c:\\program files\\google\\chrome\\application\\chrome_proxy.exe"
+    },
+    {
+      "Location": "C:\\Program Files\\Google\\Chrome\\Application\\147.0.7727.56",
+      "Name": "chrome_pwa_launcher",
+      "Enabled": false,
+      "UniqueIdentifier": "c:\\program files\\google\\chrome\\application\\147.0.7727.56\\chrome_pwa_launcher.exe"
+    },
+    {
+      "Location": "C:\\Program Files\\Google\\Chrome\\Application\\147.0.7727.56\\Installer",
+      "Name": "chrmstp",
+      "Enabled": false,
+      "UniqueIdentifier": "c:\\program files\\google\\chrome\\application\\147.0.7727.56\\installer\\chrmstp.exe"
+    },
+    {
+      "Location": "C:\\Program Files\\Google\\Chrome\\Application",
+      "Name": "chrome",
+      "Enabled": false,
+      "UniqueIdentifier": "c:\\program files\\google\\chrome\\application\\chrome.exe"
+    },
+    {
+      "Location": "C:\\Program Files\\Google\\Chrome\\Application\\PlatformExperienceHelper",
+      "Name": "platform_experience_helper",
+      "Enabled": false,
+      "UniqueIdentifier": "c:\\program files\\google\\chrome\\application\\platformexperiencehelper\\platform_experience_helper.exe"
+    }
+  ],
+  "CustomSuffixes": [],
+  "CustomProtocols": [],
+  "BuiltinSuffixesStatus": {
+    "exe": true,
+    "appref-ms": true,
+    "lnk": true
+  },
+  "BuiltinProtocolsStatus": {
+    "steam": true,
+    "epic": true,
+    "http": false
+  },
+  "UseCustomSuffixes": false,
+  "UseCustomProtocols": false,
+  "EnableStartMenuSource": true,
+  "EnableDescription": false,
+  "HideAppsPath": true,
+  "HideUninstallers": true,
+  "EnableRegistrySource": true,
+  "EnablePathSource": false,
+  "EnableUWP": true,
+  "HideDuplicatedWindowsApp": true
+}

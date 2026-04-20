@@ -1,0 +1,256 @@
+{
+  "Items": [
+    {
+      "Query": "chro",
+      "ExecutedDateTime": "2026-04-13T22:49:49.7974567+02:00"
+    },
+    {
+      "Query": "cmd",
+      "ExecutedDateTime": "2026-04-13T22:49:58.2072819+02:00"
+    },
+    {
+      "Query": "powers",
+      "ExecutedDateTime": "2026-04-13T22:50:16.6576681+02:00"
+    },
+    {
+      "Query": "\u003E cmd",
+      "ExecutedDateTime": "2026-04-13T22:54:58.643546+02:00"
+    },
+    {
+      "Query": "\u003E %appdata%",
+      "ExecutedDateTime": "2026-04-13T22:55:14.0144382+02:00"
+    },
+    {
+      "Query": "\u003E net user",
+      "ExecutedDateTime": "2026-04-13T22:56:52.5321343+02:00"
+    },
+    {
+      "Query": "cmd",
+      "ExecutedDateTime": "2026-04-13T23:16:34.3236859+02:00"
+    },
+    {
+      "Query": "powersh",
+      "ExecutedDateTime": "2026-04-13T23:16:57.0731715+02:00"
+    },
+    {
+      "Query": "powers",
+      "ExecutedDateTime": "2026-04-13T23:31:47.0684248+02:00"
+    },
+    {
+      "Query": "cmd",
+      "ExecutedDateTime": "2026-04-13T23:34:44.9166516+02:00"
+    },
+    {
+      "Query": "powersh",
+      "ExecutedDateTime": "2026-04-13T23:49:20.0151156+02:00"
+    },
+    {
+      "Query": "powers",
+      "ExecutedDateTime": "2026-04-13T23:52:18.9625287+02:00"
+    },
+    {
+      "Query": "power",
+      "ExecutedDateTime": "2026-04-13T23:58:50.0067815+02:00"
+    },
+    {
+      "Query": "neovi",
+      "ExecutedDateTime": "2026-04-14T00:50:43.0699189+02:00"
+    },
+    {
+      "Query": "powe",
+      "ExecutedDateTime": "2026-04-14T02:30:28.4950848+02:00"
+    },
+    {
+      "Query": "pow",
+      "ExecutedDateTime": "2026-04-14T02:42:31.1963348+02:00"
+    },
+    {
+      "Query": "flow",
+      "ExecutedDateTime": "2026-04-14T02:46:58.0047862+02:00"
+    },
+    {
+      "Query": "chro",
+      "ExecutedDateTime": "2026-04-14T02:48:40.4568194+02:00"
+    },
+    {
+      "Query": "ch",
+      "ExecutedDateTime": "2026-04-14T02:49:14.4038737+02:00"
+    },
+    {
+      "Query": "pow",
+      "ExecutedDateTime": "2026-04-14T03:19:04.4860874+02:00"
+    },
+    {
+      "Query": "powe",
+      "ExecutedDateTime": "2026-04-14T03:19:36.3320339+02:00"
+    },
+    {
+      "Query": "pow",
+      "ExecutedDateTime": "2026-04-14T03:20:04.4349385+02:00"
+    },
+    {
+      "Query": "po",
+      "ExecutedDateTime": "2026-04-14T03:32:05.3995792+02:00"
+    },
+    {
+      "Query": "pow",
+      "ExecutedDateTime": "2026-04-14T03:45:29.8478433+02:00"
+    },
+    {
+      "Query": "powe",
+      "ExecutedDateTime": "2026-04-14T03:47:01.2197955+02:00"
+    },
+    {
+      "Query": "pow",
+      "ExecutedDateTime": "2026-04-14T03:50:55.3118182+02:00"
+    },
+    {
+      "Query": "flow",
+      "ExecutedDateTime": "2026-04-14T04:09:16.740499+02:00"
+    },
+    {
+      "Query": "chro",
+      "ExecutedDateTime": "2026-04-14T04:46:54.0608919+02:00"
+    },
+    {
+      "Query": "yas",
+      "ExecutedDateTime": "2026-04-14T05:14:46.37119+02:00"
+    },
+    {
+      "Query": "powe",
+      "ExecutedDateTime": "2026-04-14T05:25:17.6469088+02:00"
+    },
+    {
+      "Query": "y",
+      "ExecutedDateTime": "2026-04-14T05:25:33.7503179+02:00"
+    },
+    {
+      "Query": "powe",
+      "ExecutedDateTime": "2026-04-14T06:22:47.251332+02:00"
+    },
+    {
+      "Query": "po",
+      "ExecutedDateTime": "2026-04-14T06:24:35.9645701+02:00"
+    },
+    {
+      "Query": "pow",
+      "ExecutedDateTime": "2026-04-14T06:31:21.6171836+02:00"
+    },
+    {
+      "Query": "chro",
+      "ExecutedDateTime": "2026-04-14T06:37:55.3708371+02:00"
+    },
+    {
+      "Query": "chrome",
+      "ExecutedDateTime": "2026-04-14T07:05:31.9653842+02:00"
+    },
+    {
+      "Query": "flow",
+      "ExecutedDateTime": "2026-04-15T21:19:30.9540237+02:00"
+    },
+    {
+      "Query": "pow",
+      "ExecutedDateTime": "2026-04-15T21:20:56.5826532+02:00"
+    },
+    {
+      "Query": "flo",
+      "ExecutedDateTime": "2026-04-15T21:32:39.1714552+02:00"
+    },
+    {
+      "Query": "fltheme",
+      "ExecutedDateTime": "2026-04-15T21:32:47.2245903+02:00"
+    },
+    {
+      "Query": "flo",
+      "ExecutedDateTime": "2026-04-15T21:33:04.9633632+02:00"
+    },
+    {
+      "Query": "pow",
+      "ExecutedDateTime": "2026-04-15T21:35:33.3570345+02:00"
+    },
+    {
+      "Query": "po",
+      "ExecutedDateTime": "2026-04-15T21:35:52.4265087+02:00"
+    },
+    {
+      "Query": "powe",
+      "ExecutedDateTime": "2026-04-15T21:35:59.8446241+02:00"
+    },
+    {
+      "Query": "t",
+      "ExecutedDateTime": "2026-04-15T21:36:14.9457689+02:00"
+    },
+    {
+      "Query": "ter",
+      "ExecutedDateTime": "2026-04-15T21:36:21.5442242+02:00"
+    },
+    {
+      "Query": "p",
+      "ExecutedDateTime": "2026-04-15T21:36:42.5538726+02:00"
+    },
+    {
+      "Query": "c",
+      "ExecutedDateTime": "2026-04-15T21:37:13.3918392+02:00"
+    },
+    {
+      "Query": "co",
+      "ExecutedDateTime": "2026-04-15T21:38:08.7274534+02:00"
+    },
+    {
+      "Query": "pw",
+      "ExecutedDateTime": "2026-04-15T22:01:20.4879783+02:00"
+    },
+    {
+      "Query": "brav",
+      "ExecutedDateTime": "2026-04-15T22:33:08.9236268+02:00"
+    },
+    {
+      "Query": "downloa",
+      "ExecutedDateTime": "2026-04-15T22:35:42.8038026+02:00"
+    },
+    {
+      "Query": "C:\\Users\\Public\\Downloads\\",
+      "ExecutedDateTime": "2026-04-15T22:35:44.3646319+02:00"
+    },
+    {
+      "Query": "obs",
+      "ExecutedDateTime": "2026-04-16T00:54:13.2873808+02:00"
+    },
+    {
+      "Query": "brave",
+      "ExecutedDateTime": "2026-04-16T01:01:21.6782988+02:00"
+    },
+    {
+      "Query": "pow",
+      "ExecutedDateTime": "2026-04-16T01:02:10.4622042+02:00"
+    },
+    {
+      "Query": "brave",
+      "ExecutedDateTime": "2026-04-16T01:07:36.7414915+02:00"
+    },
+    {
+      "Query": "cheat",
+      "ExecutedDateTime": "2026-04-16T01:12:56.8400408+02:00"
+    },
+    {
+      "Query": "wha",
+      "ExecutedDateTime": "2026-04-16T01:20:54.2194498+02:00"
+    },
+    {
+      "Query": "br",
+      "ExecutedDateTime": "2026-04-16T02:02:54.8214325+02:00"
+    },
+    {
+      "Query": "yas",
+      "ExecutedDateTime": "2026-04-16T02:16:44.5961381+02:00"
+    },
+    {
+      "Query": "wallp",
+      "ExecutedDateTime": "2026-04-16T02:16:59.1720613+02:00"
+    },
+    {
+      "Query": "wh",
+      "ExecutedDateTime": "2026-04-16T04:03:32.3482572+02:00"
+    }
+  ]
+}

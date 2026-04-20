@@ -1,0 +1,16 @@
+{
+  "Shell": 1,
+  "ReplaceWinR": false,
+  "CloseShellAfterPress": false,
+  "LeaveShellOpen": true,
+  "RunAsAdministrator": true,
+  "UseWindowsTerminal": true,
+  "ShowOnlyMostUsedCMDs": false,
+  "ShowOnlyMostUsedCMDsNumber": 5,
+  "CommandHistory": {
+    "cmd": 1,
+    "C:\\Users\\jadri\\AppData\\Roaming": 1,
+    "net user": 2,
+    "start eartrumpet:": 1
+  }
+}

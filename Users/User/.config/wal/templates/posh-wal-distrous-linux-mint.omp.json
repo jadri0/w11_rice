@@ -1,0 +1,237 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "console_title_template": "{{{{ if .Root }}}}root @ {{{{ end }}}}{{{{ .Shell }}}} in {{{{ .Folder }}}}",
+  "blocks": [
+    {
+      "alignment": "left",
+      "segments": [
+        {
+          "background": "{color4}",
+          "foreground": "{color0}",
+          "leading_diamond": "\ue0b2",
+          "style": "diamond",
+          "template": "<b> \uf30e MINT </b>",
+          "type": "os"
+        },
+        {
+          "background": "{color2}",
+          "foreground": "{color0}",
+          "powerline_symbol": "\ue0b0",
+          "style": "powerline",
+          "template": "<b> \uf489 {{{{ .Name }}}} </b>",
+          "type": "shell"
+        },
+        {
+          "background": "{color1}",
+          "foreground": "{color0}",
+          "powerline_symbol": "\ue0b0",
+          "style": "powerline",
+          "template": "<b> \uf09c root </b>",
+          "type": "root"
+        },
+        {
+          "type": "cmake",
+          "style": "powerline",
+          "powerline_symbol": "\ue0b0",
+          "foreground": "{color0}",
+          "background": "{color2}",
+          "template": "<b> \ue61e \ue61d cmake {{{{ .Full }}}} </b>"
+        },
+        {
+          "type": "python",
+          "style": "powerline",
+          "powerline_symbol": "\ue0b0",
+          "properties": {
+            "display_mode": "context"
+          },
+          "foreground": "{color0}",
+          "foreground_templates": [
+            "{{{{ if .Venv }}}}{color15}{{{{ end }}}}"
+          ],
+          "background": "{color3}",
+          "background_templates": [
+            "{{{{ if .Venv}}}}{color4}{{{{ end }}}}"
+          ],
+          "template": " <b>\ue73c {{{{ if .Venv }}}}{{{{ .Venv }}}} {{{{ end }}}}{{{{ .Full }}}}</b> "
+        },
+        {
+          "type": "go",
+          "style": "powerline",
+          "powerline_symbol": "\ue0b0",
+          "foreground": "{color0}",
+          "background": "{color6}",
+          "template": "<b> \u202d\ue626 {{{{ .Full }}}} </b>"
+        },
+        {
+          "type": "rust",
+          "style": "powerline",
+          "powerline_symbol": "\ue0b0",
+          "foreground": "{color15}",
+          "background": "{color5}",
+          "template": " \ue7a8 {{{{ .Full }}}} "
+        },
+        {
+          "background": "{color1}",
+          "foreground": "{color15}",
+          "powerline_symbol": "\ue0b0",
+          "properties": {
+            "branch_icon": " ",
+            "fetch_stash_count": true,
+            "fetch_status": true,
+            "fetch_upstream_icon": true,
+            "fetch_worktree_count": true
+          },
+          "style": "powerline",
+          "template": "<b> {{{{ .UpstreamIcon }}}}{{{{ .HEAD }}}}{{{{ if .BranchStatus }}}} {{{{ .BranchStatus }}}}{{{{ end }}}}{{{{ if .Working.Changed }}}} \uf044 {{{{ .Working.String }}}}{{{{ end }}}}{{{{ if and (.Working.Changed) (.Staging.Changed) }}}} |{{{{ end }}}}{{{{ if .Staging.Changed }}}}<{color7}> \uf046 {{{{ .Staging.String }}}}</>{{{{ end }}}}{{{{ if gt .StashCount 0 }}}} \ueb4b {{{{ .StashCount }}}}{{{{ end }}}} </b>",
+          "type": "git"
+        }
+      ],
+      "type": "prompt"
+    },
+    {
+      "alignment": "right",
+      "segments": [
+        {
+          "background": "{color2}",
+          "background_templates": [
+            "{{{{ if gt .Code 0 }}}}{color1}{{{{ end }}}}"
+          ],
+          "foreground": "{color0}",
+          "foreground_templates": [
+            "{{{{ if gt .Code 0 }}}}{color15}{{{{ end }}}}"
+          ],
+          "leading_diamond": "\ue0b2",
+          "properties": {
+            "always_enabled": true
+          },
+          "style": "diamond",
+          "template": "{{{{ if gt .Code 0 }}}}\uf00d{{{{ else }}}}\uf00c{{{{ end }}}}",
+          "type": "status",
+          "trailing_diamond": "\ue0b0"
+        },
+        {
+          "background": "{color8}",
+          "foreground": "{color15}",
+          "properties": {
+            "style": "roundrock",
+            "threshold": 0
+          },
+          "style": "diamond",
+          "template": " \uf252 {{{{ .FormattedMs }}}}",
+          "trailing_diamond": "\ue0b0",
+          "type": "executiontime"
+        }
+      ],
+      "type": "prompt"
+    },
+    {
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "foreground": "{color8}",
+          "style": "plain",
+          "template": "\u256d\u2500",
+          "type": "text"
+        },
+        {
+          "foreground": "{color3}",
+          "properties": {
+            "time_format": " <{color3}>\uf017 03:04:05 PM</> <{color8}>|</> \uf073 06/01/02 \uf104 January \uf142 Wednesday \uf105"
+          },
+          "style": "plain",
+          "template": "{{{{ .CurrentDate | date .Format }}}}",
+          "type": "time"
+        }
+      ],
+      "type": "prompt"
+    },
+    {
+      "alignment": "left",
+      "newline": true,
+      "type": "prompt",
+      "segments": [
+        {
+          "foreground": "{color8}",
+          "style": "plain",
+          "template": "\u2502",
+          "type": "text"
+        },
+        {
+          "style": "plain",
+          "template": "  <{color1}>\uf007 {{{{ .UserName }}}}</> <{color8}>|</> <{color5}>\udb80\udf79 {{{{ .HostName }}}}</>",
+          "type": "session"
+        }
+      ]
+    },
+    {
+      "alignment": "left",
+      "newline": true,
+      "type": "prompt",
+      "segments": [
+        {
+          "foreground": "{color8}",
+          "style": "plain",
+          "template": "\u2502",
+          "type": "text"
+        },
+        {
+          "leading_diamond": "",
+          "properties": {
+            "folder_icon": " \uf07c ",
+            "folder_separator_icon": " <{color8}>\uf061</> ",
+            "home_icon": "\uf015",
+            "style": "agnoster_short",
+            "max_depth": 4,
+            "right_format": "<u><b>%s</b></u>",
+            "mapped_locations": {
+              "~/Videos": "\uf015 <{color8}>\uf061</> \uf03d",
+              "~/Desktop": "\uf015 <{color8}>\uf061</> \uf108",
+              "~/Documents": "\uf015 <{color8}>\uf061</> \udb80\ude19",
+              "~/Downloads": "\uf015 <{color8}>\uf061</> \uf019",
+              "~/Pictures/": "\uf015 <{color8}>\uf061</> \uf03e",
+              "~/Music": "\uf015 <{color8}>\uf061</> \uf001"
+            }
+          },
+          "style": "diamond",
+          "template": "  <{color6}>{{{{ if not .Writable }}}}<{color1}>\uf09c {{{{ end }}}}{{{{ if .RootDir }}}}\ue216{{{{ else }}}}{{{{ .Path }}}}{{{{ end }}}}</> ",
+          "type": "path"
+        }
+      ]
+    },
+    {
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "foreground": "{color8}",
+          "style": "plain",
+          "template": "\u2570\u2500",
+          "type": "text"
+        },
+        {
+          "foreground": "{color8}",
+          "properties": {
+            "always_enabled": true
+          },
+          "style": "plain",
+          "template": "\u276f ",
+          "type": "status"
+        }
+      ],
+      "type": "prompt"
+    }
+  ],
+  "osc99": true,
+  "transient_prompt": {
+    "background": "transparent",
+    "foreground": "{color15}",
+    "template": "\ue285 "
+  },
+  "secondary_prompt": {
+    "background": "transparent",
+    "foreground": "{color8}",
+    "template": "\u2570\u2500\u276f "
+  },
+  "version": 3
+}

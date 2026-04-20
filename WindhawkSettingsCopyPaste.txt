@@ -1,0 +1,23 @@
+# DOWNLOAD WINDHAWK FROM THE OFFICIAL WEBPAGE, DOWNLOAD THESE MODS, 
+# ENABLE, COPY AND PASTE THESE SETTINGS INTO THEIR RESPECTIVE 
+# DETAILS > ADVANCED > MOD SETTINGS TAB
+#
+# NOTE: ONLY FOR WINDOWS 11, NO WINDHAWK FOR WINDOWS 10 :(
+
+Taskbar height and icon size
+{"TaskbarHeight":62,"IconSize":30,"TaskbarButtonWidth":48,"IconSizeSmall":16,"TaskbarButtonWidthSmall":32}
+
+Translucent Windows
+{"RenderingMod.ThemeBackground":1,"RenderingMod.SysColors":1,"RenderingMod.AccentColorControls":1,"type":"acrylicblur","AccentBlurBehind":"3A232323","FlyoutsEffects":1,"ImmersiveDarkTitle":1,"ExtendFrame":1,"CornerOption":"default","RainbowSpeed":1,"TitlebarColor.ColorTitlebar":0,"TitlebarColor.RainbowTitlebar":0,"TitlebarColor.titlerbarstyles_active":"FF0000","TitlebarColor.titlerbarstyles_inactive":"00FFFF","TitlebarTextColor.ColorTitlebarText":0,"TitlebarTextColor.RainbowTextColor":0,"TitlebarTextColor.titlerbarcolorstyles_active":"FF0000","TitlebarTextColor.titlerbarcolorstyles_inactive":"00FFFF","BorderColor.ColorBorder":0,"BorderColor.RainbowBorder":0,"BorderColor.borderstyles_active":"FF0000","BorderColor.borderstyles_inactive":"00FFFF","RuledPrograms[0].target":"mspaint.exe","RuledPrograms[0].RenderingMod.ThemeBackground":0,"RuledPrograms[0].RenderingMod.AccentColorControls":0,"RuledPrograms[0].type":"none","RuledPrograms[0].AccentBlurBehind":"3A232323","RuledPrograms[0].ImmersiveDarkTitle":0,"RuledPrograms[0].ExtendFrame":1,"RuledPrograms[0].CornerOption":"default","RuledPrograms[0].RainbowSpeed":1,"RuledPrograms[0].TitlebarColor.ColorTitlebar":0,"RuledPrograms[0].TitlebarColor.RainbowTitlebar":0,"RuledPrograms[0].TitlebarColor.titlerbarstyles_active":"FF0000","RuledPrograms[0].TitlebarColor.titlerbarstyles_inactive":"00FFFF","RuledPrograms[0].TitlebarTextColor.ColorTitlebarText":0,"RuledPrograms[0].TitlebarTextColor.RainbowTextColor":0,"RuledPrograms[0].TitlebarTextColor.titlerbarcolorstyles_active":"FF0000","RuledPrograms[0].TitlebarTextColor.titlerbarcolorstyles_inactive":"00FFFF","RuledPrograms[0].BorderColor.ColorBorder":0,"RuledPrograms[0].BorderColor.RainbowBorder":0,"RuledPrograms[0].BorderColor.borderstyles_active":"FF0000","RuledPrograms[0].BorderColor.borderstyles_inactive":"00FFFF"}
+
+Windows 11 File Explorer Styler
+{"theme":"AddressSearchOnly","backgroundTranslucentEffect":"","backgroundTranslucentEffectRegion":"entireWindow","styleConstants[0]":"","controlStyles[0].target":"","controlStyles[0].styles[0]":"","themeResourceVariables[0]":"","explorerFrameContainerHeight":0,"xamlDiagnosticsHandling":"alert"}
+
+Windows 11 Notification Center Styler
+{"theme":"TranslucentShell","controlStyles[0].target":"","controlStyles[0].styles[0]":"","styleConstants[0]":"","themeResourceVariables[0]":""}
+
+Windows 11 Start Menu Styler
+{"theme":"TranslucentStartMenu","disableNewStartMenuLayout":"1","styleConstants[0]":"","controlStyles[0].target":"","controlStyles[0].styles[0]":"","themeResourceVariables[0]":"","webContentStyles[0].target":"","webContentStyles[0].styles[0]":"","webContentCustomJs":""}
+
+Windows 11 Taskbar Styler
+{"theme":"DockLike","styleConstants[0]":"","controlStyles[0].target":"Taskbar.TaskbarFrame > Grid#RootGrid","controlStyles[0].styles[0]":"Margin=0,1,0,11","themeResourceVariables[0]":"","xamlDiagnosticsHandling":"alert","controlStyles[0].styles[1]":"CornerRadius=8","controlStyles[1].target":"Grid#SystemTrayFrameGrid","controlStyles[1].styles[0]":"Margin=8,1,8,0"}
